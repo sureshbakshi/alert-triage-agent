@@ -1,0 +1,4 @@
+﻿"Title","RunbookID","System","Summary","URL","EstimatedTime"
+"Payment API Restart Procedure","RB-101","Payment-API","Restart Payment-API pods, verify DB connection pool, confirm health check green","https://publicissapient-lloydsbank.atlassian.net/wiki/x/e4BvG","15"
+"Auth Service Failover","RB-102","Auth-Service","Fail over the Auth-Service to the standby instance, verify authentication connectivity, and confirm successful user login requests","https://publicissapient-lloydsbank.atlassian.net/wiki/x/e4BvG","20"
+"Core Switch Incident Response","RB-201","Core-Switch-DC1","Check core switch status and connectivity, identify affected network interfaces, restore network service, and verify connectivity is stable","https://publicissapient-lloydsbank.atlassian.net/wiki/x/gIBvG","30"
